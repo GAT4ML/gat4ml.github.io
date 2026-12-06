@@ -26,7 +26,7 @@ export default function SiteFooter() {
           GAT4ML on GitHub
           <Icon name="arrow" className="size-4 transition-transform group-hover:translate-x-1" />
         </a>
-        <div>© 2026 GAT4ML</div>
+        <div>© 2026 GAT4ML · Licensed under MIT</div>
       </div>
     </footer>
   );
