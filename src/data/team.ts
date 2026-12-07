@@ -27,7 +27,7 @@ export const teamMembers: TeamMember[] = [
     homepage: "https://hiyabhatt.github.io/",
   },
   {
-    name: "Aastha Pant",
+    name: "Dr. Aastha Pant",
     position: "Project-funded Postdoctoral Researcher",
     image: `${baseUrl}people/Aastha.jpeg`,
     homepage: "https://aasthapant.com/",

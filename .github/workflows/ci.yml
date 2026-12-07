@@ -54,7 +54,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: http://gat4ml.github.io
 
     steps:
       - name: Deploy to GitHub Pages
